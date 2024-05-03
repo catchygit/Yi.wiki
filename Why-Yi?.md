@@ -1,28 +1,6 @@
-# Why Yi? 
-
-  - [Ecosystem](#ecosystem)
-    - [Upstream](#upstream)
-    - [Downstream](#downstream)
-      - [Serving](#serving)
-      - [Quantization](#quantization-1)
-      - [Fine-tuning](#fine-tuning-1)
-      - [API](#api)
-  - [Benchmarks](#benchmarks)
-    - [Chat model performance](#chat-model-performance)
-    - [Base model performance](#base-model-performance)
-      - [Yi-34B and Yi-34B-200K](#yi-34b-and-yi-34b-200k)
-      - [Yi-9B](#yi-9b)
- 
 ## Ecosystem
 
 Yi has a comprehensive ecosystem, offering a range of tools, services, and models to enrich your experiences and maximize productivity.
-
-- [Upstream](#upstream)
-- [Downstream](#downstream)
-  - [Serving](#serving)
-  - [Quantization](#quantization-1)
-  - [Fine-tuning](#fine-tuning-1)
-  - [API](#api)
 
 ### Upstream
 
