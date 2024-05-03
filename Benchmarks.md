@@ -1,8 +1,3 @@
-## Benchmarks 
-
-- [Chat model performance](#chat-model-performance)
-- [Base model performance](#base-model-performance)
-
 ### Chat model performance
 
 Yi-34B-Chat model demonstrates exceptional performance, ranking first among all existing open-source models in the benchmarks including MMLU, CMMLU, BBH, GSM8k, and more.
