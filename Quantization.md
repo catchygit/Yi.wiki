@@ -14,8 +14,6 @@ python quantization/gptq/eval_quantized_model.py \
   --trust_remote_code
 ```
 
-<details style="display: inline;"><summary>For details, see the explanations below. ⬇️</summary> <ul>
-
 #### GPT-Q quantization
 
 [GPT-Q](https://github.com/IST-DASLab/gptq) is a PTQ (Post-Training Quantization)
@@ -46,8 +44,6 @@ You can run a quantized model using the `eval_quantized_model.py`:
 ```bash
 python eval_quantized_model.py --model /quantized_model --trust_remote_code
 ```
-</ul>
-</details>
 
 #### AWQ
 
@@ -65,7 +61,6 @@ python quantization/awq/eval_quantized_model.py \
   --model /quantized_model                       \
   --trust_remote_code
 ```
-<details style="display: inline;"><summary>For details, see the explanations below. ⬇️</summary> <ul>
 
 #### AWQ quantization
 
